@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-Recycle Bin",
+    "description": "An independent recycle bin for DeepSeek Harness conversations. Use “Delete conversation” below “Archive session” in a conversation’s ··· menu to move it here. Restore it to its original folder, choose a 14- or 30-day retention period, and let expired conversations be permanently deleted automatically."
+  }
+}

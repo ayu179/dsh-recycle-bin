@@ -1,0 +1,4 @@
+# dsh-Recycle Bin: one bundle row serving both the Host service and the Web UI.
+- insert:
+    - id: dsh-recycle-bin
+      name: 'dsh-recycle-bin'
